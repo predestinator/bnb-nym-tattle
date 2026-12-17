@@ -1,0 +1,801 @@
+{
+  "startedAt": "2026-12-17T03:41:11.154Z",
+  "finishedAt": "2026-12-17T03:41:17.564Z",
+  "node": "v24.22.3",
+  "tunnel": {
+    "ready": false,
+    "attempts": 2,
+    "setupMs": 2218,
+    "error": "tunnel error: gateway selection error: experienced an issue with internal client components: gateway client error: There was a network error: Connection closed normally",
+    "gateway": "nym-exit.cy.avril14th.org, gateway.pedromadeira.dev",
+    "setupConnections": [
+      {
+        "host": "validator.nymtech.net",
+        "port": 443
+      },
+      {
+        "host": "nym-exit.cy.avril14th.org",
+        "port": 9001
+      },
+      {
+        "host": "gateway.pedromadeira.dev",
+        "port": 9001
+      }
+    ],
+    "gateways": [
+      "nym-exit.cy.avril14th.org",
+      "gateway.pedromadeira.dev"
+    ]
+  },
+  "flows": [
+    {
+      "flow": "rpc eth_blockNumber",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "mixnet",
+      "calls": 1,
+      "failed": 1,
+      "reason": ""
+    },
+    {
+      "flow": "price CoinGecko BNB/USD",
+      "host": "api.coingecko.com",
+      "route": "mixnet",
+      "calls": 1,
+      "failed": 1,
+      "reason": ""
+    },
+    {
+      "flow": "pay eth_chainId",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "mixnet",
+      "calls": 1,
+      "failed": 1,
+      "reason": ""
+    },
+    {
+      "flow": "echo direct api.ipify.org",
+      "host": "api.ipify.org",
+      "route": "direct",
+      "calls": 6,
+      "failed": 0,
+      "reason": "Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible."
+    },
+    {
+      "flow": "rpc eth_blockNumber",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "calls": 6,
+      "failed": 0,
+      "reason": "Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible."
+    },
+    {
+      "flow": "rpc eth_getBalance",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "calls": 6,
+      "failed": 0,
+      "reason": "Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible."
+    },
+    {
+      "flow": "price CoinGecko BNB/USD",
+      "host": "api.coingecko.com",
+      "route": "direct",
+      "calls": 6,
+      "failed": 1,
+      "reason": "Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible."
+    },
+    {
+      "flow": "dns lookup bsc-testnet-rpc.publicnode.com",
+      "host": "dns.google",
+      "route": "direct",
+      "calls": 1,
+      "failed": 0,
+      "reason": "Lookups for the light floor, run direct in the baseline phase because the tunnel was down."
+    },
+    {
+      "flow": "geo lookup 104.20.24.117",
+      "host": "ipinfo.io",
+      "route": "direct",
+      "calls": 1,
+      "failed": 0,
+      "reason": "Lookups for the light floor, run direct in the baseline phase because the tunnel was down."
+    },
+    {
+      "flow": "dns lookup api.coingecko.com",
+      "host": "dns.google",
+      "route": "direct",
+      "calls": 1,
+      "failed": 0,
+      "reason": "Lookups for the light floor, run direct in the baseline phase because the tunnel was down."
+    },
+    {
+      "flow": "geo lookup 104.20.41.132",
+      "host": "ipinfo.io",
+      "route": "direct",
+      "calls": 1,
+      "failed": 0,
+      "reason": "Lookups for the light floor, run direct in the baseline phase because the tunnel was down."
+    },
+    {
+      "flow": "rpc eth_getTransactionCount",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "calls": 1,
+      "failed": 0,
+      "reason": "Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible."
+    },
+    {
+      "flow": "price Binance BNB/USDT",
+      "host": "data-api.binance.vision",
+      "route": "direct",
+      "calls": 1,
+      "failed": 0,
+      "reason": "Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible."
+    },
+    {
+      "flow": "pay eth_chainId",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "calls": 1,
+      "failed": 0,
+      "reason": "Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible."
+    },
+    {
+      "flow": "pay eth_getTransactionCount",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "calls": 1,
+      "failed": 0,
+      "reason": "Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible."
+    },
+    {
+      "flow": "pay eth_gasPrice",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "calls": 1,
+      "failed": 0,
+      "reason": "Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible."
+    },
+    {
+      "flow": "pay eth_sendRawTransaction",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "calls": 1,
+      "failed": 0,
+      "reason": "Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible."
+    },
+    {
+      "flow": "nym-api topology and entry gateway list",
+      "host": "validator.nymtech.net",
+      "route": "clearnet",
+      "calls": 1,
+      "reason": "The tunnel itself. The client needs the network topology before it can send a packet into the mixnet."
+    },
+    {
+      "flow": "entry gateway connection (WebSocket)",
+      "host": "nym-exit.cy.avril14th.org, gateway.pedromadeira.dev",
+      "route": "clearnet",
+      "calls": 2,
+      "reason": "The tunnel itself. This connection carries the mixnet packets. The gateway sees the client IP, not the destinations."
+    },
+    {
+      "flow": "operating system DNS lookups",
+      "host": "local resolver, then the egress proxy",
+      "route": "clearnet",
+      "calls": null,
+      "reason": "Lookups for the nym-api and gateway names happen before any tunnel exists. Lookups for app destinations run inside the tunnel through DNS over HTTPS."
+    }
+  ],
+  "echo": {
+    "mixnet": [],
+    "direct": [
+      {
+        "url": "https://api.ipify.org",
+        "ip": "104.28.250.238"
+      }
+    ],
+    "result": "not-measured",
+    "note": "The mixnet path could not be measured because the tunnel did not come up, so there is no mixnet address to compare.",
+    "directSamples": [
+      "104.28.218.236",
+      "104.28.250.238",
+      "104.28.218.236",
+      "104.28.250.238",
+      "104.28.218.236"
+    ],
+    "sampleService": "https://api.ipify.org"
+  },
+  "latency": [
+    {
+      "flow": "rpc eth_blockNumber",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "mixnet": null,
+      "mixnetRuns": 0,
+      "mixnetErrors": [],
+      "direct": 23,
+      "directRuns": 5
+    },
+    {
+      "flow": "rpc eth_getBalance",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "mixnet": null,
+      "mixnetRuns": 0,
+      "mixnetErrors": [],
+      "direct": 22,
+      "directRuns": 5
+    },
+    {
+      "flow": "price CoinGecko BNB/USD",
+      "host": "api.coingecko.com",
+      "mixnet": null,
+      "mixnetRuns": 0,
+      "mixnetErrors": [],
+      "direct": 53,
+      "directRuns": 5
+    }
+  ],
+  "floors": [
+    {
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "ip": "104.20.24.117",
+      "city": "San Francisco",
+      "region": "California",
+      "country": "US",
+      "org": "AS13335 Cloudflare, Inc.",
+      "lat": 37.7621,
+      "lon": -122.3971,
+      "km": 13845,
+      "floorMs": 135.6
+    },
+    {
+      "host": "api.coingecko.com",
+      "ip": "104.20.41.132",
+      "city": "San Francisco",
+      "region": "California",
+      "country": "US",
+      "org": "AS13335 Cloudflare, Inc.",
+      "lat": 37.7621,
+      "lon": -122.3971,
+      "km": 13845,
+      "floorMs": 135.6
+    }
+  ],
+  "payment": {
+    "from": "0xf53aB702e6ebcd64543BBB2530C14CD5c5c61eC0",
+    "to": "0x000000000000000000000000000000000000dEaD",
+    "amountBnb": "0.0001",
+    "hash": null,
+    "sendError": "rpc eth_sendRawTransaction failed (200): insufficient funds for gas * price + value: have 0 want 102100000000000",
+    "receipt": null,
+    "steps": [
+      {
+        "name": "chain id",
+        "value": 97
+      },
+      {
+        "name": "nonce",
+        "value": 0
+      },
+      {
+        "name": "gas price (wei)",
+        "value": "100000000"
+      },
+      {
+        "name": "signed locally (ms)",
+        "value": 3
+      },
+      {
+        "name": "broadcast rejected",
+        "value": "rpc eth_sendRawTransaction failed (200): insufficient funds for gas * price + value: have 0 want 102100000000000"
+      }
+    ],
+    "route": "direct (tunnel down, baseline phase)"
+  },
+  "watch": {
+    "address": "0xf53aB702e6ebcd64543BBB2530C14CD5c5c61eC0",
+    "block": 148932290,
+    "balanceBnb": "0",
+    "nonce": 0
+  },
+  "priceUsd": 433.82,
+  "tripwire": {
+    "tunnelHosts": [
+      "validator.nymtech.net",
+      "nym-exit.cy.avril14th.org",
+      "gateway.pedromadeira.dev"
+    ],
+    "bypasses": [],
+    "blocked": [
+      {
+        "at": "2026-12-17T03:41:13.405Z",
+        "phase": "app",
+        "host": "bsc-testnet-rpc.publicnode.com",
+        "port": 443,
+        "via": "connect",
+        "blocked": true
+      },
+      {
+        "at": "2026-12-17T03:41:13.407Z",
+        "phase": "app",
+        "host": "api.coingecko.com",
+        "port": 443,
+        "via": "connect",
+        "blocked": true
+      }
+    ],
+    "diagnostics": [
+      {
+        "at": "2026-12-17T03:41:11.215Z",
+        "phase": "setup",
+        "host": "validator.nymtech.net",
+        "ip": "198.18.128.21",
+        "port": 443,
+        "via": "diagnostics",
+        "blocked": false
+      },
+      {
+        "at": "2026-12-17T03:41:12.872Z",
+        "phase": "setup",
+        "host": "nym-exit.cy.avril14th.org",
+        "ip": "198.18.129.88",
+        "port": 9001,
+        "via": "diagnostics",
+        "blocked": false
+      },
+      {
+        "at": "2026-12-17T03:41:13.360Z",
+        "phase": "setup",
+        "host": "gateway.pedromadeira.dev",
+        "ip": "198.18.128.118",
+        "port": 9001,
+        "via": "diagnostics",
+        "blocked": false
+      },
+      {
+        "at": "2026-12-17T03:41:13.410Z",
+        "phase": "baseline",
+        "host": "api.ipify.org",
+        "ip": "198.18.128.23",
+        "port": 443,
+        "via": "diagnostics",
+        "blocked": false
+      },
+      {
+        "at": "2026-12-17T03:41:13.458Z",
+        "phase": "baseline",
+        "host": "api.ipify.org",
+        "ip": "198.18.128.23",
+        "port": 443,
+        "via": "diagnostics",
+        "blocked": false
+      },
+      {
+        "at": "2026-12-17T03:41:13.600Z",
+        "phase": "baseline",
+        "host": "bsc-testnet-rpc.publicnode.com",
+        "ip": "198.18.130.82",
+        "port": 443,
+        "via": "diagnostics",
+        "blocked": false
+      },
+      {
+        "at": "2026-12-17T03:41:13.655Z",
+        "phase": "baseline",
+        "host": "bsc-testnet-rpc.publicnode.com",
+        "ip": "198.18.130.82",
+        "port": 443,
+        "via": "diagnostics",
+        "blocked": false
+      },
+      {
+        "at": "2026-12-17T03:41:13.762Z",
+        "phase": "baseline",
+        "host": "api.coingecko.com",
+        "ip": "198.18.130.85",
+        "port": 443,
+        "via": "diagnostics",
+        "blocked": false
+      },
+      {
+        "at": "2026-12-17T03:41:14.222Z",
+        "phase": "baseline",
+        "host": "dns.google",
+        "ip": "198.18.130.92",
+        "port": 443,
+        "via": "diagnostics",
+        "blocked": false
+      },
+      {
+        "at": "2026-12-17T03:41:14.259Z",
+        "phase": "baseline",
+        "host": "ipinfo.io",
+        "ip": "198.18.128.19",
+        "port": 443,
+        "via": "diagnostics",
+        "blocked": false
+      },
+      {
+        "at": "2026-12-17T03:41:16.296Z",
+        "phase": "baseline",
+        "host": "data-api.binance.vision",
+        "ip": "198.18.130.87",
+        "port": 443,
+        "via": "diagnostics",
+        "blocked": false
+      }
+    ],
+    "udp": []
+  },
+  "rawFlows": [
+    {
+      "flow": "rpc eth_blockNumber",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "mixnet",
+      "at": "2026-12-17T03:41:13.373Z",
+      "ms": 1,
+      "ok": false,
+      "error": "tunnel not connected"
+    },
+    {
+      "flow": "price CoinGecko BNB/USD",
+      "url": "https://api.coingecko.com/api/v3/simple/price?ids=binancecoin&vs_currencies=usd",
+      "host": "api.coingecko.com",
+      "route": "mixnet",
+      "at": "2026-12-17T03:41:13.375Z",
+      "ms": 0,
+      "ok": false,
+      "error": "tunnel not connected"
+    },
+    {
+      "flow": "pay eth_chainId",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "mixnet",
+      "at": "2026-12-17T03:41:13.403Z",
+      "ms": 0,
+      "ok": false,
+      "error": "tunnel not connected"
+    },
+    {
+      "flow": "echo direct api.ipify.org",
+      "url": "https://api.ipify.org",
+      "host": "api.ipify.org",
+      "route": "direct",
+      "at": "2026-12-17T03:41:13.408Z",
+      "status": 200,
+      "ms": 48,
+      "ok": true
+    },
+    {
+      "flow": "echo direct api.ipify.org",
+      "url": "https://api.ipify.org",
+      "host": "api.ipify.org",
+      "route": "direct",
+      "at": "2026-12-17T03:41:13.456Z",
+      "status": 200,
+      "ms": 40,
+      "ok": true
+    },
+    {
+      "flow": "echo direct api.ipify.org",
+      "url": "https://api.ipify.org",
+      "host": "api.ipify.org",
+      "route": "direct",
+      "at": "2026-12-17T03:41:13.496Z",
+      "status": 200,
+      "ms": 25,
+      "ok": true
+    },
+    {
+      "flow": "echo direct api.ipify.org",
+      "url": "https://api.ipify.org",
+      "host": "api.ipify.org",
+      "route": "direct",
+      "at": "2026-12-17T03:41:13.521Z",
+      "status": 200,
+      "ms": 33,
+      "ok": true
+    },
+    {
+      "flow": "echo direct api.ipify.org",
+      "url": "https://api.ipify.org",
+      "host": "api.ipify.org",
+      "route": "direct",
+      "at": "2026-12-17T03:41:13.554Z",
+      "status": 200,
+      "ms": 20,
+      "ok": true
+    },
+    {
+      "flow": "echo direct api.ipify.org",
+      "url": "https://api.ipify.org",
+      "host": "api.ipify.org",
+      "route": "direct",
+      "at": "2026-12-17T03:41:13.574Z",
+      "status": 200,
+      "ms": 24,
+      "ok": true
+    },
+    {
+      "flow": "rpc eth_blockNumber",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:13.598Z",
+      "status": 200,
+      "ms": 55,
+      "ok": true
+    },
+    {
+      "flow": "rpc eth_getBalance",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:13.653Z",
+      "status": 200,
+      "ms": 106,
+      "ok": true
+    },
+    {
+      "flow": "price CoinGecko BNB/USD",
+      "url": "https://api.coingecko.com/api/v3/simple/price?ids=binancecoin&vs_currencies=usd",
+      "host": "api.coingecko.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:13.759Z",
+      "status": 200,
+      "ms": 53,
+      "ok": true
+    },
+    {
+      "flow": "rpc eth_blockNumber",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:13.813Z",
+      "status": 200,
+      "ms": 16,
+      "ok": true
+    },
+    {
+      "flow": "rpc eth_getBalance",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:13.829Z",
+      "status": 200,
+      "ms": 20,
+      "ok": true
+    },
+    {
+      "flow": "price CoinGecko BNB/USD",
+      "url": "https://api.coingecko.com/api/v3/simple/price?ids=binancecoin&vs_currencies=usd",
+      "host": "api.coingecko.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:13.849Z",
+      "status": 200,
+      "ms": 114,
+      "ok": true
+    },
+    {
+      "flow": "rpc eth_blockNumber",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:13.963Z",
+      "status": 200,
+      "ms": 18,
+      "ok": true
+    },
+    {
+      "flow": "rpc eth_getBalance",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:13.982Z",
+      "status": 200,
+      "ms": 24,
+      "ok": true
+    },
+    {
+      "flow": "price CoinGecko BNB/USD",
+      "url": "https://api.coingecko.com/api/v3/simple/price?ids=binancecoin&vs_currencies=usd",
+      "host": "api.coingecko.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:14.006Z",
+      "status": 200,
+      "ms": 29,
+      "ok": true
+    },
+    {
+      "flow": "rpc eth_blockNumber",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:14.035Z",
+      "status": 200,
+      "ms": 23,
+      "ok": true
+    },
+    {
+      "flow": "rpc eth_getBalance",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:14.058Z",
+      "status": 200,
+      "ms": 22,
+      "ok": true
+    },
+    {
+      "flow": "price CoinGecko BNB/USD",
+      "url": "https://api.coingecko.com/api/v3/simple/price?ids=binancecoin&vs_currencies=usd",
+      "host": "api.coingecko.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:14.080Z",
+      "status": 200,
+      "ms": 20,
+      "ok": true
+    },
+    {
+      "flow": "rpc eth_blockNumber",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:14.100Z",
+      "status": 200,
+      "ms": 49,
+      "ok": true
+    },
+    {
+      "flow": "rpc eth_getBalance",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:14.149Z",
+      "status": 200,
+      "ms": 17,
+      "ok": true
+    },
+    {
+      "flow": "price CoinGecko BNB/USD",
+      "url": "https://api.coingecko.com/api/v3/simple/price?ids=binancecoin&vs_currencies=usd",
+      "host": "api.coingecko.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:14.166Z",
+      "status": 200,
+      "ms": 53,
+      "ok": true
+    },
+    {
+      "flow": "dns lookup bsc-testnet-rpc.publicnode.com",
+      "url": "https://dns.google/resolve?name=bsc-testnet-rpc.publicnode.com&type=A",
+      "host": "dns.google",
+      "route": "direct",
+      "at": "2026-12-17T03:41:14.220Z",
+      "status": 200,
+      "ms": 38,
+      "ok": true
+    },
+    {
+      "flow": "geo lookup 104.20.24.117",
+      "url": "https://ipinfo.io/104.20.24.117/json",
+      "host": "ipinfo.io",
+      "route": "direct",
+      "at": "2026-12-17T03:41:14.257Z",
+      "status": 200,
+      "ms": 1179,
+      "ok": true
+    },
+    {
+      "flow": "dns lookup api.coingecko.com",
+      "url": "https://dns.google/resolve?name=api.coingecko.com&type=A",
+      "host": "dns.google",
+      "route": "direct",
+      "at": "2026-12-17T03:41:15.437Z",
+      "status": 200,
+      "ms": 13,
+      "ok": true
+    },
+    {
+      "flow": "geo lookup 104.20.41.132",
+      "url": "https://ipinfo.io/104.20.41.132/json",
+      "host": "ipinfo.io",
+      "route": "direct",
+      "at": "2026-12-17T03:41:15.450Z",
+      "status": 200,
+      "ms": 513,
+      "ok": true
+    },
+    {
+      "flow": "rpc eth_blockNumber",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:15.963Z",
+      "status": 200,
+      "ms": 22,
+      "ok": true
+    },
+    {
+      "flow": "rpc eth_getBalance",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:15.985Z",
+      "status": 200,
+      "ms": 170,
+      "ok": true
+    },
+    {
+      "flow": "rpc eth_getTransactionCount",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:16.154Z",
+      "status": 200,
+      "ms": 126,
+      "ok": true
+    },
+    {
+      "flow": "price CoinGecko BNB/USD",
+      "url": "https://api.coingecko.com/api/v3/simple/price?ids=binancecoin&vs_currencies=usd",
+      "host": "api.coingecko.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:16.280Z",
+      "status": 429,
+      "ms": 13,
+      "ok": false
+    },
+    {
+      "flow": "price Binance BNB/USDT",
+      "url": "https://data-api.binance.vision/api/v3/ticker/price?symbol=BNBUSDT",
+      "host": "data-api.binance.vision",
+      "route": "direct",
+      "at": "2026-12-17T03:41:16.294Z",
+      "status": 200,
+      "ms": 1146,
+      "ok": true
+    },
+    {
+      "flow": "pay eth_chainId",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:17.441Z",
+      "status": 200,
+      "ms": 44,
+      "ok": true
+    },
+    {
+      "flow": "pay eth_getTransactionCount",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:17.485Z",
+      "status": 200,
+      "ms": 32,
+      "ok": true
+    },
+    {
+      "flow": "pay eth_gasPrice",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:17.517Z",
+      "status": 200,
+      "ms": 22,
+      "ok": true
+    },
+    {
+      "flow": "pay eth_sendRawTransaction",
+      "url": "https://bsc-testnet-rpc.publicnode.com",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "route": "direct",
+      "at": "2026-12-17T03:41:17.542Z",
+      "status": 200,
+      "ms": 21,
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[smolmix] starting tunnel...
+this new storage will not use any encryption
+attempting to load cryptographic keys...
+Websocket to "wss://nym-exit.ua11.bhsysmx.st:9001/" is now open!
+tunnel attempt 1 failed: tunnel error: gateway selection error: experienced an issue with internal client components: gateway client error: There was a network error: Connection closed normally
+[smolmix] starting tunnel...
+attempting to restore old unencrypted data
+attempting to load cryptographic keys...
+Websocket to "wss://stake-15.turquoiselab.io:9001/" is now open!
+tunnel attempt 2 failed: tunnel error: gateway selection error: experienced an issue with internal client components: gateway client error: There was a network error: Connection closed normally
+tunnel not available, app flows will fail closed
+bypass demo: calling the native fetch for the RPC, as a careless dependency would
+bypass demo: fetch failed: ETATTLEBLOCKED
+bypass demo: opening a raw socket to the price API host
+bypass demo: tattle tripwire: blocked clearnet connection to api.coingecko.com:443

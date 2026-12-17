@@ -1,0 +1,25 @@
+
+> bnb-nym-tattle@1.0.0 report
+> node src/cli.mjs report --runs 5
+
+[smolmix] starting tunnel...
+this new storage will not use any encryption
+attempting to load cryptographic keys...
+Websocket to "wss://nym-exit.cy.avril14th.org:9001/" is now open!
+tunnel attempt 1 failed: tunnel error: gateway selection error: experienced an issue with internal client components: gateway client error: There was a network error: Connection closed normally
+[smolmix] starting tunnel...
+attempting to restore old unencrypted data
+attempting to load cryptographic keys...
+Websocket to "wss://gateway.pedromadeira.dev:9001/" is now open!
+tunnel attempt 2 failed: tunnel error: gateway selection error: experienced an issue with internal client components: gateway client error: There was a network error: Connection closed normally
+tunnel not available, app flows will fail closed
+watch failed: tunnel not connected
+price failed: tunnel not connected
+payment stopped: tunnel not connected
+skipping mixnet latency: tunnel down
+bypass demo: calling the native fetch for the RPC, as a careless dependency would
+bypass demo: fetch failed: ETATTLEBLOCKED
+bypass demo: opening a raw socket to the price API host
+bypass demo: tattle tripwire: blocked clearnet connection to api.coingecko.com:443
+direct payment rpc eth_sendRawTransaction failed (200): insufficient funds for gas * price + value: have 0 want 102100000000000
+wrote report/report.json, report/routing-report.md, report/index.html

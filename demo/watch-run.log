@@ -1,0 +1,13 @@
+[smolmix] starting tunnel...
+this new storage will not use any encryption
+attempting to load cryptographic keys...
+Websocket to "wss://exits-nl-10.aurorasky.org:9001/" is now open!
+tunnel attempt 1 failed: tunnel error: gateway selection error: experienced an issue with internal client components: gateway client error: There was a network error: Connection closed normally
+[smolmix] starting tunnel...
+attempting to restore old unencrypted data
+attempting to load cryptographic keys...
+Websocket to "wss://exit-node.finland-3.nym.cat:9001/" is now open!
+tunnel attempt 2 failed: tunnel error: gateway selection error: experienced an issue with internal client components: gateway client error: There was a network error: Connection closed normally
+tunnel not available, app flows will fail closed
+watch failed: tunnel not connected
+price failed: tunnel not connected

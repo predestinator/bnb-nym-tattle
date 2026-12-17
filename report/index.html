@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tattle routing report</title>
+<style>
+body{font:15px/1.5 system-ui,sans-serif;max-width:980px;margin:32px auto;padding:0 16px;color:#1d1d1f;background:#fafaf7}
+h1{margin-bottom:4px}h2{margin-top:36px;border-bottom:1px solid #ddd;padding-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;margin:12px 0}
+th,td{border:1px solid #ddd;padding:5px 7px;text-align:left;vertical-align:top}
+th{background:#f0efe9}
+code{font-family:ui-monospace,Menlo,monospace;font-size:12.5px}
+.badge{display:inline-block;padding:2px 8px;border-radius:10px;font-size:13px;background:#f6d6d0}
+svg{width:100%;height:auto;background:#fff;border:1px solid #e3e2dc}
+.lbl{font-size:12px;fill:#333}.val{font-size:11px;fill:#333}
+.mix{fill:#3b6ea5}.dir{fill:#c9c4b5}.floor{stroke:#b5341c;stroke-width:1.5;stroke-dasharray:3 2}.floorlbl{font-size:10px;fill:#b5341c}
+.steps{padding-left:20px}.steps li{margin:4px 0}.steps span{display:inline-block;min-width:190px;color:#555}
+</style></head><body>
+<p class="badge">tunnel down</p>
+<h1>Tattle routing report</h1>
+<p>Run started 2026-12-17T03:41:11.154Z, finished 2026-12-17T03:41:17.564Z. Node v24.22.3.</p>
+<p>The Nym tunnel did not come up. Setup failed after 2218 ms: tunnel error: gateway selection error: experienced an issue with internal client components: gateway client error: There was a network error: Connection closed normally</p>
+<p>Attempts: 2. Each attempt reached the nym-api and opened a WebSocket to an entry gateway, and each gateway closed it during registration.</p>
+<h2>1. Outbound flows</h2>
+<table>
+<tr><th>Flow</th><th>Host</th><th>Route</th><th>Calls</th><th>Failed</th><th>Reason for clearnet</th></tr>
+<tr><td>rpc eth_blockNumber</td><td>bsc-testnet-rpc.publicnode.com</td><td>mixnet</td><td>1</td><td>1</td><td></td></tr>
+<tr><td>price CoinGecko BNB/USD</td><td>api.coingecko.com</td><td>mixnet</td><td>1</td><td>1</td><td></td></tr>
+<tr><td>pay eth_chainId</td><td>bsc-testnet-rpc.publicnode.com</td><td>mixnet</td><td>1</td><td>1</td><td></td></tr>
+<tr><td>echo direct api.ipify.org</td><td>api.ipify.org</td><td>direct</td><td>6</td><td>0</td><td>Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible.</td></tr>
+<tr><td>rpc eth_blockNumber</td><td>bsc-testnet-rpc.publicnode.com</td><td>direct</td><td>6</td><td>0</td><td>Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible.</td></tr>
+<tr><td>rpc eth_getBalance</td><td>bsc-testnet-rpc.publicnode.com</td><td>direct</td><td>6</td><td>0</td><td>Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible.</td></tr>
+<tr><td>price CoinGecko BNB/USD</td><td>api.coingecko.com</td><td>direct</td><td>6</td><td>1</td><td>Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible.</td></tr>
+<tr><td>dns lookup bsc-testnet-rpc.publicnode.com</td><td>dns.google</td><td>direct</td><td>1</td><td>0</td><td>Lookups for the light floor, run direct in the baseline phase because the tunnel was down.</td></tr>
+<tr><td>geo lookup 104.20.24.117</td><td>ipinfo.io</td><td>direct</td><td>1</td><td>0</td><td>Lookups for the light floor, run direct in the baseline phase because the tunnel was down.</td></tr>
+<tr><td>dns lookup api.coingecko.com</td><td>dns.google</td><td>direct</td><td>1</td><td>0</td><td>Lookups for the light floor, run direct in the baseline phase because the tunnel was down.</td></tr>
+<tr><td>geo lookup 104.20.41.132</td><td>ipinfo.io</td><td>direct</td><td>1</td><td>0</td><td>Lookups for the light floor, run direct in the baseline phase because the tunnel was down.</td></tr>
+<tr><td>rpc eth_getTransactionCount</td><td>bsc-testnet-rpc.publicnode.com</td><td>direct</td><td>1</td><td>0</td><td>Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible.</td></tr>
+<tr><td>price Binance BNB/USDT</td><td>data-api.binance.vision</td><td>direct</td><td>1</td><td>0</td><td>Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible.</td></tr>
+<tr><td>pay eth_chainId</td><td>bsc-testnet-rpc.publicnode.com</td><td>direct</td><td>1</td><td>0</td><td>Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible.</td></tr>
+<tr><td>pay eth_getTransactionCount</td><td>bsc-testnet-rpc.publicnode.com</td><td>direct</td><td>1</td><td>0</td><td>Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible.</td></tr>
+<tr><td>pay eth_gasPrice</td><td>bsc-testnet-rpc.publicnode.com</td><td>direct</td><td>1</td><td>0</td><td>Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible.</td></tr>
+<tr><td>pay eth_sendRawTransaction</td><td>bsc-testnet-rpc.publicnode.com</td><td>direct</td><td>1</td><td>0</td><td>Direct run of an app flow in the baseline phase, because the tunnel was down. Listed so the clearnet use is visible.</td></tr>
+<tr><td>nym-api topology and entry gateway list</td><td>validator.nymtech.net</td><td>clearnet</td><td>1</td><td></td><td>The tunnel itself. The client needs the network topology before it can send a packet into the mixnet.</td></tr>
+<tr><td>entry gateway connection (WebSocket)</td><td>nym-exit.cy.avril14th.org, gateway.pedromadeira.dev</td><td>clearnet</td><td>2</td><td></td><td>The tunnel itself. This connection carries the mixnet packets. The gateway sees the client IP, not the destinations.</td></tr>
+<tr><td>operating system DNS lookups</td><td>local resolver, then the egress proxy</td><td>clearnet</td><td></td><td></td><td>Lookups for the nym-api and gateway names happen before any tunnel exists. Lookups for app destinations run inside the tunnel through DNS over HTTPS.</td></tr>
+</table>
+<h2>2. Source IP seen by an echo service</h2>
+<table>
+<tr><th>Echo service</th><th>Mixnet</th><th>Direct</th></tr>
+<tr><td>https://api.ipify.org</td><td>not tried</td><td>104.28.250.x (address A)</td></tr>
+</table>
+<p>Result: NOT MEASURED. The mixnet path could not be measured because the tunnel did not come up, so there is no mixnet address to compare.</p>
+<p>Direct echo repeated 5 times against https://api.ipify.org: 2 different addresses (104.28.218.x (address B), 104.28.250.x (address A)).</p>
+<p>Direct addresses are masked to the first three octets or groups, and each distinct address gets a letter.</p>
+<h2>3. Bypass check</h2>
+<p>Mechanism: Tattle tripwire. It wraps <code>net.Socket.prototype.connect</code> to refuse clearnet connections once armed, and subscribes to the <code>net.client.socket</code> diagnostics channel, the check Nym documents for Node.js, to log attempts on its own.</p>
+<table>
+<tr><th>Host</th><th>Port</th><th>Phase</th><th>Seen by</th><th>Result</th></tr>
+<tr><td>validator.nymtech.net</td><td>443</td><td>setup</td><td>diagnostics</td><td>tunnel setup, 1</td></tr>
+<tr><td>nym-exit.cy.avril14th.org</td><td>9001</td><td>setup</td><td>diagnostics</td><td>tunnel setup, 1</td></tr>
+<tr><td>gateway.pedromadeira.dev</td><td>9001</td><td>setup</td><td>diagnostics</td><td>tunnel setup, 1</td></tr>
+<tr><td>api.ipify.org</td><td>443</td><td>baseline</td><td>diagnostics</td><td>declared baseline, 2</td></tr>
+<tr><td>bsc-testnet-rpc.publicnode.com</td><td>443</td><td>baseline</td><td>diagnostics</td><td>declared baseline, 2</td></tr>
+<tr><td>api.coingecko.com</td><td>443</td><td>baseline</td><td>diagnostics</td><td>declared baseline, 1</td></tr>
+<tr><td>dns.google</td><td>443</td><td>baseline</td><td>diagnostics</td><td>declared baseline, 1</td></tr>
+<tr><td>ipinfo.io</td><td>443</td><td>baseline</td><td>diagnostics</td><td>declared baseline, 1</td></tr>
+<tr><td>data-api.binance.vision</td><td>443</td><td>baseline</td><td>diagnostics</td><td>declared baseline, 1</td></tr>
+<tr><td>bsc-testnet-rpc.publicnode.com</td><td>443</td><td>app</td><td>connect wrapper</td><td>blocked</td></tr>
+<tr><td>api.coingecko.com</td><td>443</td><td>app</td><td>connect wrapper</td><td>blocked</td></tr>
+</table>
+<p>Result: PASS, no app-phase TCP connection went to a host other than the tunnel hosts.</p>
+<p>Deliberate bypass attempts blocked by the tripwire: 2.</p>
+<p>Limits: the diagnostics channel sees new TCP connections only, so a request on a reused socket, UDP and other threads do not show. Tunnel hosts stay allowed after setup. The connect wrapper stops a bypass from this process, but a child process would need the tripwire loaded too. DNS lookups by the operating system are not sockets of this process.</p>
+<h2>4. Latency</h2>
+<p>Tunnel setup: failed after 2218 ms.</p>
+<table>
+<tr><th>Flow</th><th>Host</th><th>Mixnet median ms</th><th>Direct median ms</th><th>Runs (mixnet/direct)</th><th>Light floor ms</th><th>Direct / floor</th></tr>
+<tr><td>rpc eth_blockNumber</td><td>bsc-testnet-rpc.publicnode.com</td><td>not run</td><td>23</td><td>0/5</td><td>135.6</td><td>0.2</td></tr>
+<tr><td>rpc eth_getBalance</td><td>bsc-testnet-rpc.publicnode.com</td><td>not run</td><td>22</td><td>0/5</td><td>135.6</td><td>0.2</td></tr>
+<tr><td>price CoinGecko BNB/USD</td><td>api.coingecko.com</td><td>not run</td><td>53</td><td>0/5</td><td>135.6</td><td>0.4</td></tr>
+</table>
+<p>The light floor is the round trip on the great circle from Goa at the speed of light in fibre (about 204,000 km/s). Destinations are located from the address a DNS over HTTPS lookup returns, and ipinfo places both Cloudflare addresses in San Francisco.</p>
+<p>The direct medians come in under that floor (rpc eth_blockNumber 23 ms, rpc eth_getBalance 22 ms, price CoinGecko BNB/USD 53 ms). Light cannot do that, so the requests are not travelling to San Francisco. This box sends all outbound traffic through an egress proxy, and the proxy most likely answers from a cache or keeps warm connections to the CDN, or the anycast address is served from somewhere much closer to Goa. Treat the floor as a reference line for the mixnet comparison, and treat these direct numbers as the time to the proxy's answer.</p>
+<table>
+<tr><th>Host</th><th>Address</th><th>Location</th><th>Network</th><th>Distance km</th><th>Floor ms</th></tr>
+<tr><td>bsc-testnet-rpc.publicnode.com</td><td>104.20.24.117</td><td>San Francisco, US</td><td>AS13335 Cloudflare, Inc.</td><td>13845</td><td>135.6</td></tr>
+<tr><td>api.coingecko.com</td><td>104.20.41.132</td><td>San Francisco, US</td><td>AS13335 Cloudflare, Inc.</td><td>13845</td><td>135.6</td></tr>
+</table>
+<h2>Latency against the light floor</h2><svg viewBox="0 0 720 192" role="img" aria-label="Latency per flow"><text x="0" y="34" class="lbl">rpc eth_blockNumber</text><rect x="210" y="20" width="0" height="14" class="mix"/><text x="216" y="31" class="val">mixnet not run</text><rect x="210" y="37" width="190.9433962264151" height="14" class="dir"/><text x="406.9433962264151" y="48" class="val">23 ms direct</text><line x1="1335.7358490566037" x2="1335.7358490566037" y1="18" y2="53" class="floor"/><text x="1338.7358490566037" y="16" class="floorlbl">floor 135.6 ms</text><text x="0" y="91" class="lbl">rpc eth_getBalance</text><rect x="210" y="77" width="0" height="14" class="mix"/><text x="216" y="88" class="val">mixnet not run</text><rect x="210" y="94" width="182.64150943396228" height="14" class="dir"/><text x="398.64150943396226" y="105" class="val">22 ms direct</text><line x1="1335.7358490566037" x2="1335.7358490566037" y1="75" y2="110" class="floor"/><text x="1338.7358490566037" y="73" class="floorlbl">floor 135.6 ms</text><text x="0" y="148" class="lbl">price CoinGecko BNB/USD</text><rect x="210" y="134" width="0" height="14" class="mix"/><text x="216" y="145" class="val">mixnet not run</text><rect x="210" y="151" width="440" height="14" class="dir"/><text x="656" y="162" class="val">53 ms direct</text><line x1="1335.7358490566037" x2="1335.7358490566037" y1="132" y2="167" class="floor"/><text x="1338.7358490566037" y="130" class="floorlbl">floor 135.6 ms</text></svg><h2>5. One payment, step by step</h2><ol class="steps"><li><span>chain id</span><code>97</code></li><li><span>nonce</span><code>0</code></li><li><span>gas price (wei)</span><code>100000000</code></li><li><span>signed locally (ms)</span><code>3</code></li><li><span>broadcast rejected</span><code>rpc eth_sendRawTransaction failed (200): insufficient funds for gas * price + value: have 0 want 102100000000000</code></li></ol>
+<p>Watched 0xf53aB702e6ebcd64543BBB2530C14CD5c5c61eC0 at block 148932290: balance 0 tBNB, nonce 0. BNB price: 433.82 USD.</p>
+<p>Payment of 0.0001 tBNB from 0xf53aB702e6ebcd64543BBB2530C14CD5c5c61eC0 to 0x000000000000000000000000000000000000dEaD, route direct (tunnel down, baseline phase).</p>
+<table>
+<tr><th>Step</th><th>Value</th></tr>
+<tr><td>chain id</td><td>97</td></tr>
+<tr><td>nonce</td><td>0</td></tr>
+<tr><td>gas price (wei)</td><td>100000000</td></tr>
+<tr><td>signed locally (ms)</td><td>3</td></tr>
+<tr><td>broadcast rejected</td><td>rpc eth_sendRawTransaction failed (200): insufficient funds for gas * price + value: have 0 want 102100000000000</td></tr>
+</table>
+</body></html>

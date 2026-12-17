@@ -1,0 +1,20 @@
+{
+  "name": "bnb-nym-tattle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BNB Smart Chain testnet agent that routes through the Nym mixnet and writes its own routing report",
+  "type": "module",
+  "engines": {
+    "node": ">=22.17"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "report": "node src/cli.mjs report --runs 5",
+    "watch": "node src/cli.mjs watch",
+    "bypass": "node src/cli.mjs bypass"
+  },
+  "dependencies": {
+    "@nymproject/mix-fetch": "^3.1.2",
+    "viem": "^2.58.13"
+  }
+}
