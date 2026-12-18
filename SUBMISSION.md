@@ -1,6 +1,6 @@
 # HackQuest submission: Tattle
 
-Status: draft. Nothing has been submitted. The repo is private and needs Sahil's OK before it is made public. The HackQuest form has not been opened, and no HackQuest account was created.
+Status: draft. Nothing has been submitted on HackQuest yet. Sahil approved making the repo and report page public on 18 Dec 2026. The repo is public, and the routing report is hosted on GitHub Pages.
 
 | Field | Value |
 |---|---|
@@ -13,10 +13,10 @@ Status: draft. Nothing has been submitted. The repo is private and needs Sahil's
 | Contact email | sahil.netwin@gmail.com |
 | Team | Sahil Bhalerao (solo) |
 | GitHub | https://github.com/predestinator |
-| Project codebase | https://github.com/predestinator/bnb-nym-tattle (private; make public only after Sahil's OK) |
-| App website | `report/index.html` in the repo, the routing report page. It is not hosted, because hosting it would make it public. |
+| Project codebase | https://github.com/predestinator/bnb-nym-tattle (public) |
+| App website | https://predestinator.github.io/bnb-nym-tattle/report/ (routing report; also [report.json](https://predestinator.github.io/bnb-nym-tattle/report/report.json) and [routing-report.md](https://predestinator.github.io/bnb-nym-tattle/report/routing-report.md)) |
 | X post introducing the product | Draft in `X_POST_DRAFT.md`. Not posted; Sahil OKs and posts. |
-| Video pitch | `demo/tattle-demo.mp4`, under 3 minutes |
+| Video pitch | `demo/tattle-demo.mp4` (2:46), also at https://predestinator.github.io/bnb-nym-tattle/demo/tattle-demo.mp4 |
 | Network | BNB Smart Chain testnet (chain id 97), RPC https://bsc-testnet-rpc.publicnode.com |
 | Demo wallet | 0xf53aB702e6ebcd64543BBB2530C14CD5c5c61eC0 (unfunded) |
 | Deadline | Jan 15 2027 23:59 UTC (Jan 16 2027 05:29 IST) |
@@ -46,5 +46,5 @@ Node.js, `@nymproject/mix-fetch` 3.1.2 (smolmix), viem for local transaction sig
 
 - The mixnet tunnel did not come up from the build machine. Its egress proxy drops TLS on ports other than 443, and Nym entry gateways use wss on port 9001. No request went through the mixnet, so the mixnet source IP and mixnet latency are missing. Run `node src/cli.mjs report` on a network that allows port 9001 to fill them in.
 - The demo wallet has no tBNB. The BNB testnet faucet needs an hCaptcha, so the signed payment was rejected with "insufficient funds". Fund 0xf53aB702e6ebcd64543BBB2530C14CD5c5c61eC0 to get a confirmed transaction.
-- The repo and the report page are private or local until Sahil approves making them public.
-- Sahil needs to review the project and the X post before anything goes out.
+- The Cloudflare Pages deploy could not run: the only Cloudflare API token on the build machine belongs to a different account (Vitti), not Sahil's account 9cce852150affe46d8af0f5af18b7a30. The report is served from GitHub Pages instead.
+- The X post is still a draft and has not been posted.
